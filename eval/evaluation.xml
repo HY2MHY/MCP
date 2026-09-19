@@ -1,0 +1,43 @@
+<evaluation>
+  <qa_pair>
+    <question>Find the project that requires a person to make the final decision on risky material. What is the project title?</question>
+    <answer>Content Review Assistant</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which date appears in the meeting note that confirms the offline retrieval direction? Answer YYYY-MM-DD.</question>
+    <answer>2026-07-18</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>After finding the retrieval project, inspect its privacy section. Does it send note contents to an external indexing service? Answer Yes or No.</question>
+    <answer>No</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>The review workflow has a frozen synthetic evaluation set. How many examples does it contain? Answer with a number only.</question>
+    <answer>120</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Follow the meeting's link to the review project's decision. Who or what is the final gate?</question>
+    <answer>Human review</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>In the design review, who owns the local indexing benchmark? Answer with the first name only.</question>
+    <answer>Leo</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which future baseline was deferred when the first prototype selected deterministic local retrieval?</question>
+    <answer>Vector search</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which ranking method supports Chinese queries in the retrieval project? Answer using the short method name in the note.</question>
+    <answer>Chinese two-character grams</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which person owns the frozen evaluation set mentioned by the project notes? Answer with the first name only.</question>
+    <answer>Mina</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Read the privacy and trade-off sections of the retrieval project. Is the current ranker both offline and transparent? Answer True or False.</question>
+    <answer>True</answer>
+  </qa_pair>
+</evaluation>
+

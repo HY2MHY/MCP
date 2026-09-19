@@ -4,7 +4,7 @@
 
 **Status:** public-safe prototype · **Role:** independent design and implementation · **Origin:** sanitized reconstruction of a knowledge-retrieval component built during a 2026 summer automation project.
 
-[中文说明](README.zh-CN.md) · [Architecture](docs/ARCHITECTURE.md) · [Evaluation](docs/EVALUATION.md) · [Failure analysis](docs/FAILURE_ANALYSIS.md)
+[中文说明](README.zh-CN.md) · [Bilingual docs index](docs/README.md) · [Architecture](docs/ARCHITECTURE.md) · [Evaluation](docs/EVALUATION.md) · [Failure analysis](docs/FAILURE_ANALYSIS.md)
 
 ## What it demonstrates
 
@@ -44,7 +44,7 @@ The process uses stdio and waits for an MCP client. For an interactive inspectio
 uv run mcp dev src/obsidian_knowledge_mcp/server.py
 ```
 
-Run the included sample vault:
+Run the included sample vault ([English demo](demo/README.md) · [中文演示](demo/README.zh-CN.md)):
 
 ```bash
 export OBSIDIAN_VAULT_PATH="$PWD/examples/sample_vault"
@@ -111,4 +111,3 @@ docs/                        architecture, case, PRD, evaluation, failures
 ## License
 
 MIT. See [LICENSE](LICENSE).
-

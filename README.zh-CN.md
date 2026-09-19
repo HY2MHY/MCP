@@ -6,7 +6,7 @@
 **个人职责：** 独立完成产品边界、检索逻辑、MCP 工具设计、测试与文档  
 **项目来源：** 对 2026 年暑期自动化项目中“知识检索 MCP”模块的去敏重构；不包含公司数据、群聊原文、人员信息、飞书标识或密钥。
 
-[架构说明](docs/ARCHITECTURE.md) · [评测设计](docs/EVALUATION.md) · [失败分析](docs/FAILURE_ANALYSIS.md) · [English](README.md)
+[English](README.md) · [双语文档索引](docs/README.md) · [架构说明](docs/ARCHITECTURE.zh-CN.md) · [评测设计](docs/EVALUATION.zh-CN.md) · [失败分析](docs/FAILURE_ANALYSIS.zh-CN.md)
 
 ## 业务问题与目标用户
 
@@ -34,7 +34,7 @@ Obsidian 适合沉淀个人知识，但 AI 客户端经常面临三个问题：
 
 ## Demo
 
-仓库提供不含真实信息的合成 Vault 与可复现调用结果，见 [demo/README.md](demo/README.md)。无需配置任何 API Key 即可完成演示。
+仓库提供不含真实信息的合成 Vault 与可复现调用结果，见 [中文 Demo](demo/README.zh-CN.md)。无需配置任何 API Key 即可完成演示。
 
 ## 工具设计
 

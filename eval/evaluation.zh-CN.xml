@@ -1,0 +1,43 @@
+<evaluation>
+  <qa_pair>
+    <question>找到要求由人来对高风险素材做最终判断的项目。项目标题是什么？</question>
+    <answer>Content Review Assistant</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>确认离线检索方向的会议笔记日期是什么？请用 YYYY-MM-DD 格式回答。</question>
+    <answer>2026-07-18</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>找到检索项目并阅读隐私小节。它是否会把笔记内容发送到外部索引服务？只回答“是”或“否”。</question>
+    <answer>否</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>审核工作流的冻结合成评测集包含多少个样例？只回答数字。</question>
+    <answer>120</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>沿会议记录中的链接找到审核项目的决策。什么是最终闸门？</question>
+    <answer>Human review</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>设计评审中，谁负责本地索引基准测试？只回答英文名。</question>
+    <answer>Leo</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>第一版选择确定性本地检索时，把哪种未来基线推迟了？</question>
+    <answer>Vector search</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>检索项目使用哪种排序方法支持中文问题？请使用笔记中的英文短名称回答。</question>
+    <answer>Chinese two-character grams</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>项目笔记中，谁负责冻结的评测集？只回答英文名。</question>
+    <answer>Mina</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>阅读检索项目的隐私和权衡小节。当前排序器是否同时满足离线和透明？只回答 True 或 False。</question>
+    <answer>True</answer>
+  </qa_pair>
+</evaluation>
+

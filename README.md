@@ -31,8 +31,8 @@ All tools are declared read-only and closed-world. The server never edits the va
 Requirements: Python 3.10+ and [`uv`](https://docs.astral.sh/uv/).
 
 ```bash
-git clone <your-repository-url>
-cd obsidian-knowledge-mcp
+git clone https://github.com/HY2MHY/MCP.git
+cd MCP
 uv sync --extra dev
 export OBSIDIAN_VAULT_PATH="/absolute/path/to/your/Obsidian Vault"
 uv run obsidian-knowledge-mcp
@@ -62,7 +62,7 @@ Use an absolute path to the repository and vault:
       "command": "uv",
       "args": [
         "--directory",
-        "/absolute/path/to/obsidian-knowledge-mcp",
+        "/absolute/path/to/MCP",
         "run",
         "obsidian-knowledge-mcp"
       ],
